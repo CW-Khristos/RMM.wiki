@@ -12,9 +12,9 @@ A brief overview of each script available can be found below, as well as link to
      - Integrates Re-Agent and Re-Probe, does not accept parameters
    - AVD_Latest_Tool
      - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
-   - [powerCFG](https://github.com/CW-Khristos/RMM/blob/master/NAble/powerCFG.vbs)
+   - [powerCFG](https://github.com/CW-Khristos/RMM/blob/main/NAble/powerCFG.vbs)
      - Turn Hibernation On / Off and set High Perf Power Plan
-   - [qSMART](https://github.com/CW-Khristos/RMM/blob/master/NAble/SMART/qSMART.ps1)
+   - [qSMART](https://github.com/CW-Khristos/RMM/blob/main/NAble/SMART/qSMART.ps1)
      - Query Drive SMART Attributes
    - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs) | [Project](https://github.com/CW-Khristos/CW_MSI/projects/1) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Re-Agent)
      - Automates download and install of CW Windows Agent
@@ -22,55 +22,55 @@ A brief overview of each script available can be found below, as well as link to
      - Automates download and install of CW Windows Software Probe
    - [RMM_Logo](https://github.com/CW-Khristos/RMM/blob/dev/NAble/rmm_logo.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/11) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/RMM_Logo)
      - Automates download and setup of CW RMMTech User Logo
-   - [SNMPparam](https://github.com/CW-Khristos/RMM/blob/master/NAble/SNMPparam.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/5) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/SNMPparam)
+   - [SNMPparam](https://github.com/CW-Khristos/RMM/blob/main/NAble/SNMPparam.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/5) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/SNMPparam)
      - Designed to configure / monitor SNMP configurations
-   - [SVCperm](https://github.com/CW-Khristos/RMM/blob/master/NAble/SVCperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/7) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/SVCperm)
+   - [SVCperm](https://github.com/CW-Khristos/RMM/blob/main/NAble/SVCperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/7) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/SVCperm)
      - Designed to configure Service Logon permissions for target user
      - Optionally; will apply user logon credentials to target service
 
  - **MSP Backups** : 
-   - [LSVperm](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/LSVperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/10) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/LSVPerm)
+   - [LSVperm](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/LSVperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/10) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/LSVPerm)
      - Update MSP Backup service logon, restricts LSV permissions
-   - [MSP_Archive](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_Archive.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/23) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Set_MSPArchive)
+   - [MSP_Archive](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_Archive.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/23) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Set_MSPArchive)
      - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
-   - [MSP_Config](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_Config.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/19) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Config)
+   - [MSP_Config](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_Config.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/19) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Config)
      - Allows for backend modification of MSP Backup 'config.ini' configuration file
-   - [MSP_Filter](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_Filter.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/21) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Filter)
+   - [MSP_Filter](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_Filter.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/21) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Filter)
      - Allows for automated backend modification of MSP Backup Files & Folders inclusions and exclusions
-   - [MSP_LSV](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/msp_lsv.vbs)
+   - [MSP_LSV](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/msp_lsv.vbs)
      - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
-   - [MSP_PostBackup](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/msp_postbackup.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/14) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Pre---Post-MSP-Backup-Scripts)
+   - [MSP_PostBackup](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/msp_postbackup.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/14) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Pre---Post-MSP-Backup-Scripts)
      - Designed to restart Databases and Services
-   - [MSP_PreBackup](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/msp_prebackup.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/14) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Pre---Post-MSP-Backup-Scripts)
+   - [MSP_PreBackup](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/msp_prebackup.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/14) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Pre---Post-MSP-Backup-Scripts)
      - Designed to stop Services and Databases to allow file copy to "Offline" directory
      - Utilizes RoboCopy to "mirror" source to destination exactly
      - MSP Backups exclude "Online" directory and include "Offline" directory
-   - [MSP_Rotate](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_Rotate.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/9) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Rotate)
+   - [MSP_Rotate](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_Rotate.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/9) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Rotate)
      - Archives and rotates MSP Backup Debug Log and LSV Destination storage
-   - [MSP_SSHeal](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_SSHeal.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/1) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_SSHeal)
+   - [MSP_SSHeal](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_SSHeal.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/1) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_SSHeal)
      - Self-Healing script to automate recovery of MSP Backup System State backups
-   - [MSP_Sync](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_Sync.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/15) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Sync)
+   - [MSP_Sync](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_Sync.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/15) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/MSP_Sync)
      - Designed to automate full Files & Folders Restore utilizing MSP Backup ClientTool CMD Utility
      - Planned for on-demand or recurring task execution
-   - [MSP_Update](https://github.com/CW-Khristos/RMM//blob/master/NAble/NAble%20Backups/MSP_Update.vbs)
+   - [MSP_Update](https://github.com/CW-Khristos/RMM//blob/main/NAble/NAble%20Backups/MSP_Update.vbs)
      - Forces device to download and install latest MSP Backup Manager Client.
 
 
  - **MISC** : 
    - [AcctClean](https://github.com/CW-Khristos/RMM/blob/dev/NAble/AcctClean.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/16) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/AcctClean)
      - Designed to automate identifying and removing all unnecessary local user accounts from a target device
-   - [CClutter](https://github.com/CW-Khristos/RMM/blob/master/NAble/CClutter.vbs) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/CClutter)
+   - [CClutter](https://github.com/CW-Khristos/RMM/blob/main/NAble/CClutter.vbs) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/CClutter)
      - Clears disk space by removing typical temp files
    - CSize
      - Calculate approx size of user "Documents" directory
-   - [Disk_Usage](https://github.com/CW-Khristos/RMM/blob/master/NAble/disk_usage.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/13) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Disk_Usage)
+   - [Disk_Usage](https://github.com/CW-Khristos/RMM/blob/main/NAble/disk_usage.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/13) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/Disk_Usage)
      - Designed to automate analysis and reporting of Disk Usage statistics using X.Robot CMD Utility
    - DrvMap
      - Map specified Network Share, specified Drive Letter, uses credentials
-   - [FastNet](https://github.com/CW-Khristos/RMM/blob/master/NAble/fastnet.vbs) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/FastNet)
+   - [FastNet](https://github.com/CW-Khristos/RMM/blob/main/NAble/fastnet.vbs) | [KB / Wiki](https://github.com/CW-Khristos/RMM/wiki/FastNet)
      - Automate download and execution of Fast SpeedTest CMD Utility for remote speed tests with logging
    - Percent_Rename - Renames files / folders containing "%"
-   - [PingTest](https://github.com/CW-Khristos/RMM/blob/master/NAble/pingtest.vbs)
+   - [PingTest](https://github.com/CW-Khristos/RMM/blob/main/NAble/pingtest.vbs)
      - Ping Test with Logging and Tracert
    - Reboot_Check
      - Identify and reboot devices with required reboots
@@ -84,10 +84,10 @@ A brief overview of each script available can be found below, as well as link to
      - Semi-Auto AV Defender Uninstaller
    - SysNFO
      - Collect system information for plan setup / auditing
-   - [TaskKill_Force](https://github.com/CW-Khristos/RMM/blob/master/NAble/TaskKill_Force.vbs)
-   - [VSS_Fix](https://github.com/CW-Khristos/RMM/blob/master/NAble/VSS_Fix.vbs)
+   - [TaskKill_Force](https://github.com/CW-Khristos/RMM/blob/main/NAble/TaskKill_Force.vbs)
+   - [VSS_Fix](https://github.com/CW-Khristos/RMM/blob/main/NAble/VSS_Fix.vbs)
      - Re-registers VSS components
    - WMI_Disk
      - Collects WMI Disk data, used as detailed report triggered by self-healing
-   - [WMI_FIX_NORESTART](https://github.com/CW-Khristos/RMM/blob/master/NAble/WMI_FIX_NORESTART.vbs)
-   - [WMI_FIX_RESTART](https://github.com/CW-Khristos/RMM/blob/master/NAble/WMI_FIX_RESTART.vbs)
+   - [WMI_FIX_NORESTART](https://github.com/CW-Khristos/RMM/blob/main/NAble/WMI_FIX_NORESTART.vbs)
+   - [WMI_FIX_RESTART](https://github.com/CW-Khristos/RMM/blob/main/NAble/WMI_FIX_RESTART.vbs)
